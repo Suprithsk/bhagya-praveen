@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap');
+
+@font-face {
+  font-family: 'Candle Script';
+  src: url('/font/candlescript.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --rose: #800020;
+  --rose-deep: #5c0018;
+  --gold: #c9a84c;
+  --gold-soft: #d4b483;
+  --cream: #fff0f3;
+  --sage: #a0404e;
+  --sage-deep: #6b0020;
+  --sage-soft: #fde8ec;
+  --ink: #2d1a1e;
+  --foreground: #2d1a1e;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Cormorant Garamond', serif;
+  background: var(--cream);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  text-align: left;
+  border: none;
+  min-height: 100svh;
+  display: block;
+}
+
+.font-script {
+  font-family: 'Candle Script', cursive;
+  font-weight: 300;
+  font-synthesis: weight;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.font-cinzel { font-family: 'Cinzel', serif; }
+.font-serif-display { font-family: 'Cormorant Garamond', serif; }
+
+@keyframes float-petal {
+  0%   { transform: translateY(0) rotate(0deg) translateX(0); opacity: 0; }
+  10%  { opacity: 1; }
+  90%  { opacity: 0.8; }
+  100% { transform: translateY(110vh) rotate(720deg) translateX(80px); opacity: 0; }
+}
+.animate-float-petal { animation: float-petal linear infinite; }
+
+@keyframes drift {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  33% { transform: translateY(-8px) rotate(5deg); }
+  66% { transform: translateY(4px) rotate(-3deg); }
+}
+.animate-drift { animation: drift 4s ease-in-out infinite; }
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-up { animation: fade-up 0.7s ease forwards; }
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.animate-fade-in { animation: fade-in 0.8s ease forwards; }
+
+@keyframes shimmer {
+  0%, 100% { box-shadow: 0 0 16px 4px rgba(201,168,76,0.5); }
+  50%       { box-shadow: 0 0 28px 8px rgba(201,168,76,0.8); }
+}
+.animate-shimmer { animation: shimmer 2.5s ease-in-out infinite; }
+
+@keyframes butterfly-fly {
+  0%   { transform: translate(-10vw, 60vh) rotate(-8deg) scale(1); }
+  20%  { transform: translate(20vw, 35vh) rotate(6deg) scale(1.05); }
+  40%  { transform: translate(45vw, 55vh) rotate(-4deg) scale(0.95); }
+  60%  { transform: translate(65vw, 25vh) rotate(8deg) scale(1.1); }
+  80%  { transform: translate(85vw, 45vh) rotate(-6deg) scale(1); }
+  100% { transform: translate(110vw, 30vh) rotate(4deg) scale(1); }
+}
+@keyframes butterfly-flap {
+  0%, 100% { transform: scaleX(1); }
+  50%       { transform: scaleX(0.55); }
+}
+
+.butterfly-path {
+  position: fixed; top: 0; left: 0; z-index: 40;
+  pointer-events: none;
+  animation: butterfly-fly 18s linear infinite;
+  will-change: transform;
+}
+.butterfly-wings {
+  display: inline-block;
+  animation: butterfly-flap 0.25s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.gradient-gold { background: linear-gradient(135deg, #c9a84c, #e8c878, #b8943c); }
+.shadow-elegant { box-shadow: 0 8px 32px rgba(0,0,0,0.12); }
+.shadow-soft    { box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+.shadow-gold    { box-shadow: 0 4px 16px rgba(201,168,76,0.4); }
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
