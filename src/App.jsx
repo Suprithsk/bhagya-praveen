@@ -9,7 +9,7 @@ import PresenceSection from './components/PresenceSection';
 import FamiliesSection from './components/FamiliesSection';
 import VenueSection from './components/VenueSection';
 import Footer from './components/Footer';
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from '@vercel/analytics/react';
 export default function App() {
   const [opened, setOpened] = useState(false);
   const [fading, setFading] = useState(false);

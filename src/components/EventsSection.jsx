@@ -18,7 +18,7 @@ const EVENTS = [
     subtitle: 'A joyful evening of haldi, blessings and laughter',
     date: 'FRI · 3rd July 2026',
     time: '06:30 PM',
-    venue: 'Fulai Garden Hall',
+    venue: 'Majestic Palace',
     imageRight: true,
   },
   {
@@ -27,7 +27,7 @@ const EVENTS = [
     subtitle: 'The sacred seven vows under the floral mandap',
     date: 'SAT · 4th July 2026',
     time: '07:30 AM',
-    venue: 'Fulai Garden Hall',
+    venue: 'Majestic Palace',
     imageRight: false,
   },
   {
@@ -36,7 +36,7 @@ const EVENTS = [
     subtitle: 'The exchange of garlands and a joyous celebration',
     date: 'SAT · 4th July 2026',
     time: '12:30 PM',
-    venue: 'Fulai Garden Hall',
+    venue: 'Majestic Palace',
     imageRight: true,
   },
 ];

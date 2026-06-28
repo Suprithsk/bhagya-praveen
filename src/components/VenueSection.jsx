@@ -2,9 +2,9 @@ import GoldDivider from './GoldDivider';
 import SectionDecorations from './SectionDecorations';
 
 export default function VenueSection() {
-  const mapsUrl = 'https://maps.app.goo.gl/r9VzP1pZjLSRPnP99';
-  const embedUrl = 'https://www.google.com/maps?q=Fulai+Garden+Zirapwadi+Phaltan+Satara&output=embed';
-  const directionsUrl = 'https://www.google.com/maps/dir/?api=1&destination=Fulai+Garden+Zirapwadi+Phaltan+Satara';
+  const mapsUrl = 'https://www.google.com/maps/place/Majestic+Palace,lawns+%26+AC+Banquet+Hall,+Jatra+Link+Road,+Nandur+Naka,+Nashik,+Maharashtra+422003/data=!4m2!3m1!1s0x3bddc17c281bfbd3:0xd7c195a5b11c57b7!18m1!1e1';
+  const embedUrl = 'https://www.google.com/maps?q=Majestic+Palace+Nandur+Naka+Nashik+Maharashtra+422003&output=embed';
+  const directionsUrl = 'https://www.google.com/maps/dir/?api=1&destination=Majestic+Palace+Nandur+Naka+Nashik+Maharashtra+422003&destination_place_id=0x3bddc17c281bfbd3:0xd7c195a5b11c57b7';
 
   return (
     <section style={{ position: 'relative', padding: '5rem 1.5rem', background: 'var(--cream)' }}>
@@ -18,7 +18,7 @@ export default function VenueSection() {
         </h2>
         <GoldDivider />
         <p className="font-serif-display" style={{ fontSize: 'clamp(1rem, 2.5vw, 1.25rem)', color: 'rgba(45,45,45,0.8)', maxWidth: 480, margin: '0 auto' }}>
-          Fulai Garden, Zirapwadi, Phaltan, Satara, Maharashtra
+          Majestic Palace
         </p>
 
         <div style={{
@@ -35,7 +35,7 @@ export default function VenueSection() {
           />
         </div>
 
-        <a href={directionsUrl} target="_blank" rel="noreferrer" style={{ display: 'inline-block', marginTop: 32 }}>
+        <a href={mapsUrl} target="_blank" rel="noreferrer" style={{ display: 'inline-block', marginTop: 32 }}>
           <button
             style={{
               display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: 8,
