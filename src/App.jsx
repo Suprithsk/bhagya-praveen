@@ -9,7 +9,7 @@ import PresenceSection from './components/PresenceSection';
 import FamiliesSection from './components/FamiliesSection';
 import VenueSection from './components/VenueSection';
 import Footer from './components/Footer';
-
+import { Analytics } from "@vercel/analytics/next"
 export default function App() {
   const [opened, setOpened] = useState(false);
   const [fading, setFading] = useState(false);
@@ -38,7 +38,10 @@ export default function App() {
   }
 
   return (
+    <>
+    <Analytics />
     <div style={{ position: 'relative' }}>
+    
       <FloatingPetals count={18} />
       <Butterfly />
 
@@ -95,5 +98,6 @@ export default function App() {
         </main>
       )}
     </div>
+    </>
   );
 }
